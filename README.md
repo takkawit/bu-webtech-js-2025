@@ -1,0 +1,2 @@
+- nickname : wave
+- favorate Food : Squid
